@@ -1,0 +1,3 @@
+Nosso Número;Seu Número;Data Vencimento;Data Pagamento;Valor Título;Valor Pago;Juros/Multa/Encargos;Valor Líquido;Forma Liquidação;Motivo Ocorrência;Data Crédito;Origem Retorno;CNPJ/CPF Pagador;Nome Pagador;Carteira;Variação Carteira;Conta Corrente;DV Conta;Nosso Número Correspondente
+123456;001;15/12/2024;16/12/2024;1000,00;1000,00;0,00;1000,00;PIX;Pagamento Normal;16/12/2024;Banco;12345678901;João Silva;109;001;12345;6;ABC123
+789012;002;20/12/2024;21/12/2024;2500,50;2500,50;0,00;2500,50;TED;Pagamento Normal;21/12/2024;Banco;98765432100;Maria Santos;109;001;12345;6;DEF456
